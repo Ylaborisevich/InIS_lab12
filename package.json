@@ -1,0 +1,10 @@
+{
+  "name": "lab12",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c blue,magenta \"npm run dev --prefix server\" \"npm run dev --prefix client -- --host 127.0.0.1 --port 3000\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
